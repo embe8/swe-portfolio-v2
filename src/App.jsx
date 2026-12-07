@@ -72,7 +72,7 @@ export default function Portfolio() {
         },
         {
           label: 'Deployed Application',
-          url: 'https://www.capy-chat.eebon.com/',
+          url: 'https://www.capychat.erika-dev.com/',
           icon: <ExternalLink className="icon" />
         }
       ],
